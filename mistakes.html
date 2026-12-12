@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Where I Went Wrong 🪞</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪞</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="mistakes">
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  <div class="bg-floaters" id="bg-floaters" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <nav class="stepper" aria-label="Page progress">
+      <a href="index.html" class="step-dot done" data-nav title="Page 1: Hey">✓</a>
+      <a href="letter.html" class="step-dot done" data-nav title="Page 2: Letter">✓</a>
+      <a href="mistakes.html" class="step-dot active" aria-current="page" title="Page 3: Mistakes">3</a>
+      <a href="promises.html" class="step-dot" data-nav title="Page 4: Promises">4</a>
+      <a href="forgive.html" class="step-dot" data-nav title="Page 5: Forgive?">5</a>
+    </nav>
+
+    <button
+      type="button"
+      class="sound-toggle"
+      id="sound-toggle"
+      aria-pressed="false"
+      aria-label="Toggle soft click sounds"
+    >
+      🔇 Sound: Off
+    </button>
+  </header>
+
+  <main class="page-shell">
+    <section class="card card-tape">
+      <span class="section-tag">🪞 Page 3 of 5 • Where I Went Wrong</span>
+      <h2>What I realize now...</h2>
+      <p class="section-sub">Tap each cute card to flip it 🥺</p>
+
+      <div class="flip-grid" id="flip-grid"></div>
+
+      <p class="flip-progress" id="flip-progress">0 / 3 cards opened 🥺</p>
+    </section>
+
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="letter.html" class="btn-secondary" data-nav>← Back</a>
+      <a href="promises.html" class="btn-primary" data-nav>Next: My promises 🤞 →</a>
+    </nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

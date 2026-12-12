@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Can You Forgive Me, Rudra? 🥺</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="forgive">
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  <div class="bg-floaters" id="bg-floaters" aria-hidden="true"></div>
+  <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+
+  <header class="top-bar">
+    <nav class="stepper" aria-label="Page progress">
+      <a href="index.html" class="step-dot done" data-nav title="Page 1: Hey">✓</a>
+      <a href="letter.html" class="step-dot done" data-nav title="Page 2: Letter">✓</a>
+      <a href="mistakes.html" class="step-dot done" data-nav title="Page 3: Mistakes">✓</a>
+      <a href="promises.html" class="step-dot done" data-nav title="Page 4: Promises">✓</a>
+      <a href="forgive.html" class="step-dot active" aria-current="page" title="Page 5: Forgive?">5</a>
+    </nav>
+
+    <button
+      type="button"
+      class="sound-toggle"
+      id="sound-toggle"
+      aria-pressed="false"
+      aria-label="Toggle soft click sounds"
+    >
+      🔇 Sound: Off
+    </button>
+  </header>
+
+  <main class="page-shell">
+    <section class="card card-tape forgive-card">
+      <div class="bear-stage mini" aria-hidden="true">
+        <div class="bear" id="forgive-bear">
+          <span class="bear-bow">🎀</span>
+          <div class="bear-ear left"></div>
+          <div class="bear-ear right"></div>
+          <div class="bear-head">
+            <div class="bear-eye left"></div>
+            <div class="bear-eye right"></div>
+            <div class="bear-blush left"></div>
+            <div class="bear-blush right"></div>
+            <div class="bear-snout">
+              <div class="bear-nose"></div>
+              <div class="bear-mouth"></div>
+            </div>
+          </div>
+          <span class="bear-heart">💗</span>
+        </div>
+        <div class="bear-shadow"></div>
+      </div>
+
+      <span class="section-tag">🥺 Page 5 of 5 • Final Question</span>
+      <h2 id="forgive-heading">Can you forgive me, Rudra? 🥺</h2>
+      <p class="section-sub" id="forgive-sub">
+        You don't have to say yes right away. Take your time. I just wanted you to know how much you mean to me.
+      </p>
+
+      <div class="choice-arena" id="choice-arena">
+        <button type="button" class="btn-yes" id="yes-btn">
+          Yes, I forgive you 💖
+        </button>
+        <button type="button" class="btn-no" id="no-btn">
+          No 😤
+        </button>
+      </div>
+
+      <p class="dodge-note" id="dodge-note"></p>
+
+      <div class="happy-result" id="happy-result" aria-live="polite">
+        <div class="rudra-avatar-wrap">
+          <img
+            src="image.png"
+            alt="Rudra smiling"
+            class="rudra-avatar"
+          />
+          <span class="rudra-avatar-sticker" aria-hidden="true">🎉</span>
+        </div>
+        <h3 class="happy-title" id="happy-title">
+          YAYYYY! 😭💗 Thank you, Rudra. You're the best. Now come here, you owe me a hug!
+        </h3>
+        <p class="happy-sub" id="happy-sub">
+          And yes, that treat is still completely on me. 🍕🍫💕
+        </p>
+      </div>
+    </section>
+
+    <footer class="footer-card">
+      <p class="footer-intro" id="footer-intro">
+        Your best friend, your occasional headache, and your forever idiot,
+      </p>
+      <p class="footer-sign" id="footer-sign">Ayush 💕</p>
+      <span class="footer-treat" id="footer-treat">
+        P.S. The treat is still on me. No escaping that. 🍕
+      </span>
+    </footer>
+
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="promises.html" class="btn-secondary" data-nav>← Back</a>
+      <a href="index.html" class="btn-secondary" data-nav>Read from start ↺</a>
+    </nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

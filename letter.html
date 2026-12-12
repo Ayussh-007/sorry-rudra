@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>A Letter For You, Rudra 💌</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="letter">
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  <div class="bg-floaters" id="bg-floaters" aria-hidden="true"></div>
+
+  <header class="top-bar">
+    <nav class="stepper" aria-label="Page progress">
+      <a href="index.html" class="step-dot done" data-nav title="Page 1: Hey">✓</a>
+      <a href="letter.html" class="step-dot active" aria-current="page" title="Page 2: Letter">2</a>
+      <a href="mistakes.html" class="step-dot" data-nav title="Page 3: Mistakes">3</a>
+      <a href="promises.html" class="step-dot" data-nav title="Page 4: Promises">4</a>
+      <a href="forgive.html" class="step-dot" data-nav title="Page 5: Forgive?">5</a>
+    </nav>
+
+    <button
+      type="button"
+      class="sound-toggle"
+      id="sound-toggle"
+      aria-pressed="false"
+      aria-label="Toggle soft click sounds"
+    >
+      🔇 Sound: Off
+    </button>
+  </header>
+
+  <main class="page-shell">
+    <section class="card card-tape">
+      <span class="section-tag">💌 Page 2 of 5 • From My Heart</span>
+      <h2>Hey Rudra...</h2>
+      <p class="section-sub" id="before-apology-sub">
+        There's something I've been wanting to tell you, and I hope you'll hear me out. 💗
+      </p>
+
+      <div class="envelope-banner">
+        <span>✉️</span>
+        <span>Sealed with honesty & zero excuses</span>
+      </div>
+
+      <div class="typewriter-box" aria-live="polite">
+        <span id="typewriter-text"></span><span class="cursor" id="typewriter-cursor"></span>
+      </div>
+
+      <div class="typewriter-actions">
+        <span class="letter-hint">Take your time reading 🧸</span>
+        <button type="button" class="btn-ghost-sm" id="skip-typewriter-btn">
+          Show full message ✨
+        </button>
+      </div>
+    </section>
+
+    <nav class="page-nav" aria-label="Page navigation">
+      <a href="index.html" class="btn-secondary" data-nav>← Back</a>
+      <a href="mistakes.html" class="btn-primary" data-nav>Next: What I realize 🪞 →</a>
+    </nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
